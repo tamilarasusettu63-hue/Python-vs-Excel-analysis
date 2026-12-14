@@ -1,0 +1,24 @@
+                             python       excel  match
+Total sales              2519350.00  2519350.00   True
+Orders                      2000.00     2000.00   True
+Average order               1259.68     1259.68   True
+Region | East             500190.00   500190.00   True
+Region | North            777780.00   777780.00   True
+Region | South            683620.00   683620.00   True
+Region | West             557760.00   557760.00   True
+Product | Bag             658800.00   658800.00   True
+Product | Bottle          237750.00   237750.00   True
+Product | Headphones     1479600.00  1479600.00   True
+Product | Notebook        113850.00   113850.00   True
+Product | Pen              29350.00    29350.00   True
+Month | 1                 474980.00   474980.00   True
+Month | 2                 475220.00   475220.00   True
+Month | 3                 452630.00   452630.00   True
+Month | 4                 371990.00   371990.00   True
+Month | 5                 339770.00   339770.00   True
+Month | 6                 404760.00   404760.00   True
+Avg order | Accessories     1409.67     1409.67   True
+Avg order | Electronics     4697.14     4697.14   True
+Avg order | Stationery       136.51      136.51   True
+
+21 of 21 checks match

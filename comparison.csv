@@ -1,0 +1,22 @@
+metric,python,excel,match
+Total sales,2519350.0,2519350.0,True
+Orders,2000.0,2000.0,True
+Average order,1259.68,1259.68,True
+Region | East,500190.0,500190.0,True
+Region | North,777780.0,777780.0,True
+Region | South,683620.0,683620.0,True
+Region | West,557760.0,557760.0,True
+Product | Bag,658800.0,658800.0,True
+Product | Bottle,237750.0,237750.0,True
+Product | Headphones,1479600.0,1479600.0,True
+Product | Notebook,113850.0,113850.0,True
+Product | Pen,29350.0,29350.0,True
+Month | 1,474980.0,474980.0,True
+Month | 2,475220.0,475220.0,True
+Month | 3,452630.0,452630.0,True
+Month | 4,371990.0,371990.0,True
+Month | 5,339770.0,339770.0,True
+Month | 6,404760.0,404760.0,True
+Avg order | Accessories,1409.67,1409.67,True
+Avg order | Electronics,4697.14,4697.14,True
+Avg order | Stationery,136.51,136.51,True

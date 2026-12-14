@@ -1,0 +1,22 @@
+metric,python
+Total sales,2519350.0
+Orders,2000.0
+Average order,1259.675
+Region | East,500190.0
+Region | North,777780.0
+Region | South,683620.0
+Region | West,557760.0
+Product | Bag,658800.0
+Product | Bottle,237750.0
+Product | Headphones,1479600.0
+Product | Notebook,113850.0
+Product | Pen,29350.0
+Month | 1,474980.0
+Month | 2,475220.0
+Month | 3,452630.0
+Month | 4,371990.0
+Month | 5,339770.0
+Month | 6,404760.0
+Avg order | Accessories,1409.6698113207547
+Avg order | Electronics,4697.142857142857
+Avg order | Stationery,136.51096282173498
